@@ -1,0 +1,93 @@
+:root{
+  --mist:#f4f7f5; --slate:#192b3d; --muted:#41546a; --blue:#245d78;
+  --green:#28734e; --deep-green:#205d43; --vivid:#087b42;
+  --line:#d7e2dc; --white:#fff;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;color:var(--slate);background:var(--blue);font:16px/1.55 'Segoe UI',Arial,Helvetica,sans-serif}
+a{color:var(--deep-green);text-underline-offset:3px}
+a:focus-visible{outline:3px solid #087b42;outline-offset:4px}
+img{max-width:100%;height:auto}
+.frame{min-height:100vh;background:var(--mist);border-inline:clamp(20px,8.3vw,150px) solid var(--blue);border-bottom:46px solid var(--blue);display:flex;flex-direction:column}
+.header{background:var(--mist)}
+.header-inner{max-width:1160px;margin:auto;padding:12px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--blue);font:700 clamp(16px,2vw,23px)/1.2 Georgia,'Times New Roman',serif;text-decoration:none}
+.brand img{width:46px;height:46px;object-fit:contain}
+.brand span span{color:var(--green)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px 22px}
+.nav a{font-size:14px;font-weight:600;color:var(--slate);text-decoration:none}
+.nav a:hover,.nav a[aria-current=page]{color:var(--blue);text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:6px}
+.key{display:block;width:100%;height:8px;color:var(--deep-green)}
+.landing{width:100%;max-width:1040px;margin:0 auto;text-align:center;padding:20px 28px 28px}
+.season-title{font:400 clamp(25px,3vw,35px)/1.13 Georgia,'Times New Roman',serif;color:var(--deep-green);margin:0 0 5px}
+.season-sub{font-weight:600;letter-spacing:.04em;color:var(--blue);font-size:15px;margin:0 0 15px}
+.greeting-art{display:block;width:min(100%,535px);margin:0 auto;border:1px solid rgba(25,43,61,.17);box-shadow:0 5px 20px #192b3d1a;border-radius:3px}
+.season-message{font-size:15px;color:var(--muted);max-width:670px;margin:12px auto 0}
+.vision{border-top:1px solid var(--line);margin:22px auto 0;padding-top:19px}
+.vision h1{font:400 clamp(26px,3.4vw,38px)/1.15 Georgia,'Times New Roman',serif;margin:0;color:var(--blue)}
+.vision .tagline{font:600 16px/1.4 Georgia,'Times New Roman',serif;margin:7px 0 16px}
+.vision .tagline em{font-style:normal;color:var(--deep-green)}
+.practices{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:center}
+.practice{border:1px solid var(--line);border-top:3px solid var(--blue);background:var(--white);padding:16px 18px 14px;display:flex;flex-direction:column;justify-content:center}
+.practice:nth-child(2){border-top-color:var(--green)}
+.practice h2{font:700 clamp(17px,2.0vw,21px)/1.24 'Segoe UI',Arial,sans-serif;margin:0 0 6px}
+.practice .label{font-size:12px;font-weight:800;letter-spacing:.125em;color:var(--vivid);margin:0 0 7px;text-transform:uppercase}
+.practice p:last-child{color:var(--muted);margin:0;font-size:15px}
+.method{color:var(--deep-green);font-size:15px;letter-spacing:.14em;font-weight:800;margin:17px 0}
+.actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}
+.button{display:inline-flex;justify-content:center;align-items:center;padding:11px 20px;min-height:44px;border:1.5px solid var(--blue);background:var(--blue);border-radius:3px;color:white;font-size:14px;font-weight:700;text-decoration:none}
+.button:hover{background:#19475e;border-color:#19475e}
+.button.secondary{background:transparent;color:var(--deep-green);border-color:var(--green)}
+.button.secondary:hover{background:#e6efe9}
+.coming{color:var(--muted);font-size:14px;margin:14px 0 0}
+.closing{font:italic 17px/1.45 Georgia,'Times New Roman',serif;margin:12px auto 0;color:var(--slate)}
+.contact-line{font-size:14px;margin:12px 0 0}
+.footer{margin-top:auto;text-align:center;border-top:1px solid var(--line);padding:17px 20px 18px;color:var(--muted)}
+.footer-links{display:flex;align-items:center;justify-content:center;gap:12px 24px;flex-wrap:wrap;margin:0 0 7px}
+.footer-links a{display:inline-flex;align-items:center;line-height:1;text-decoration:none}
+.footer-links img{height:32px;width:auto;display:block}
+.markham{font:700 32px/1 Georgia,serif;color:var(--slate)}
+.markham span{color:#a87940}
+.footer p{font-size:11px;letter-spacing:.035em;margin:2px 0}
+.announcement{max-width:800px;width:100%;margin:0 auto;padding:34px 26px 42px}
+.announcement .heading{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.announcement h1{font:400 clamp(29px,4vw,42px)/1.12 Georgia,'Times New Roman',serif;color:var(--blue);margin:10px 0}
+.announcement h2{font:400 clamp(23px,3vw,29px)/1.25 Georgia,'Times New Roman',serif;color:var(--blue);margin:25px 0 8px}
+.announcement p{margin:0 0 13px}
+.announcement .lead{font:600 17px/1.4 Georgia,'Times New Roman',serif;color:var(--deep-green)}
+.announcement .practice-sub{font-weight:700;color:var(--deep-green);margin-bottom:10px}
+.announcement ul{margin:0 0 15px;padding-left:24px}
+.announcement li{padding-left:3px;margin:3px 0}
+.announcement figure{margin:19px 0 15px}
+.announcement figure img{display:block;width:100%;border:1px solid var(--line)}
+.announcement figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:6px}
+.announcement .method{font-size:16px;margin:12px 0}
+.announcement .closing{font-size:19px;margin-top:20px}
+.announcement .signature{color:var(--deep-green);font-weight:600}
+.announcement .actions{justify-content:flex-start;margin:25px 0 0}
+.print-only{display:none}
+@media(max-width:860px){.frame{border-inline-width:14px;border-bottom-width:24px}.header-inner{padding-inline:18px}.nav{gap:10px 15px}.landing{padding-inline:20px}}
+@media(max-width:600px){.frame{border-inline-width:7px;border-bottom-width:14px}.header-inner{flex-direction:column;justify-content:center;gap:9px;padding:12px 10px 13px}.brand img{width:39px;height:39px}.brand{font-size:20px}.nav{justify-content:center;gap:8px 16px}.nav a{font-size:13px}.landing{padding:18px 14px 24px}.practices{grid-template-columns:1fr;gap:10px}.practice{padding:14px}.season-message{font-size:14px}.vision{margin-top:18px}.vision h1{font-size:28px}.vision .tagline{font-size:15px}.method{font-size:13px}.actions .button{width:100%}.announcement{padding:22px 16px 30px}.footer-links{gap:10px 16px}.footer-links img{height:27px}}
+@media print{
+  @page{size:Letter;margin:.65in .7in}
+  html,body,.frame{background:white;color:var(--slate);font-family:Arial,sans-serif;font-size:11pt;line-height:1.43}
+  .frame{border:0;display:block;min-height:0}
+  .header,.footer,.announcement .actions{display:none}
+  .announcement{max-width:none;width:auto;padding:0;margin:0}
+  .announcement .heading{border-bottom:1.5px solid var(--blue);margin-bottom:16px;padding-bottom:8px}
+  .announcement h1{font-size:28pt;margin:0 0 8pt}
+  .announcement h2{font-size:20pt;margin:17pt 0 5pt;break-after:avoid}
+  .announcement p{margin:0 0 9pt}
+  .announcement li{margin:2pt 0}
+  .announcement ul{margin-bottom:10pt}
+  .announcement figure{margin:14pt 0 11pt;break-inside:avoid}
+  .announcement figcaption{font-size:9pt}
+  .announcement .lead,.announcement .method{font-size:13pt}
+  .announcement .closing{font-size:15pt}
+  .print-page{break-before:page}
+  .print-only{display:block}
+  a{text-decoration:none;color:inherit}
+}
+.brand .brand-tagline{display:block;color:var(--deep-green);font:600 10px/1.3 'Segoe UI',Arial,sans-serif;letter-spacing:.025em;margin-top:4px}
+@media(max-width:600px){.brand .brand-tagline{font-size:9px}}
